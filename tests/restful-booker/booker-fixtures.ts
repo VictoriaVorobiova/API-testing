@@ -27,7 +27,7 @@ export const test = base.extend<Fixtures>({
       token = fs.readFileSync("tests/restful-booker/.token", {
         encoding: "utf-8",
       });
-      console.log(token);
+      // console.log(token);
     }
 
     const requestWithToken = await newRequest.newContext({
